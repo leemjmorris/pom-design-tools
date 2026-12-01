@@ -1,0 +1,21 @@
+# Default deny: only the reviewed public scaffold is eligible for normal staging.
+# This is convenience, NOT a security boundary; force-add bypasses ignores.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/.nojekyll
+!/docs/field-notes/
+!/docs/field-notes/quest-authoring/
+!/docs/field-notes/quest-authoring/index.html
+!/docs/field-notes/quest-authoring/character.png
+!/docs/field-notes/quest-authoring/validation.png
+!/docs/field-notes/quest-authoring/corrected.png
+!/docs/index.html
+!/docs/assets/
+!/docs/assets/site.css
+!/docs/demos/
+!/docs/demos/passive.html
+!/docs/demos/passive.js
+!/docs/demos/npc-quest.html
+!/docs/demos/npc-quest.js
